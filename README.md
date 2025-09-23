@@ -6,6 +6,29 @@ A modern, full-stack civic engagement platform that empowers citizens to report 
 ![React](https://img.shields.io/badge/React-18.3.1-blue)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)
 ![Supabase](https://img.shields.io/badge/Supabase-2.53.0-green)
+### Screenshots
+
+#### Account Creation
+![Homepage](IMG-20250923-WA0010.jpg)
+![Admin Dashboard](IMG-20250923-WA0017.jpg)
+![Account creation](IMG-20250923-WA0016.jpg)
+ 
+ 
+
+#### Issue Management View
+![Issue Management](IMG-20250923-WA0015.jpg)
+#### Admin panel form
+![panel](IMG-20250923-WA0013.jpg)
+
+#### Report Issue Form
+![Report Issue Form](./docs/IMG-20250923-WA0012.jpg)
+
+#### Management and analysis for civic issues across community
+![analysis](IMG-20250923-WA0011.jpg)
+
+---
+
+*These images showcase key parts of the CivicTrack platform, including account setup, issue reporting, admin panels, and map visualization.*
 
 ## ✨ Features
 
@@ -258,3 +281,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 **Made with ❤️ for better communities everywhere**
+
